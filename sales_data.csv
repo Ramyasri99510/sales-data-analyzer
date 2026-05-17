@@ -1,0 +1,13 @@
+order_id,product,region,revenue,month
+1,Laptop,North,75000,January
+2,Phone,South,45000,January
+3,Tablet,East,30000,February
+4,Laptop,West,90000,February
+5,Phone,North,60000,March
+6,Tablet,South,25000,March
+7,Laptop,East,85000,April
+8,Phone,West,55000,April
+9,Tablet,North,35000,May
+10,Laptop,South,95000,May
+11,Phone,East,50000,June
+12,Tablet,West,40000,June

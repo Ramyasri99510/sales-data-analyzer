@@ -1,0 +1,5 @@
+SALES SUMMARY
+========================================
+Total Revenue: Rs. 685,000
+Top Product: Laptop
+Best Region: West
